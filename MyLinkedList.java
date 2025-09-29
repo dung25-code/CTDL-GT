@@ -137,34 +137,6 @@ public class MyLinkedList {
         n2.next = n3;
 
         printLinkedList(n1);
-        // printLinkedList(n2);
-        // printLinkedList(n3);
-
-        // n1 = addToHead(n1, 0);
-        // printLinkedList(n1);
-
-        // n1 = addToTail(n1, 0);
-        // printLinkedList(n1);
-
-        // n1 = addToIndex(n1, 0, 0);
-        // printLinkedList(n1);
-
-        // n1 = addToIndex(n1, 4, 0);
-        // printLinkedList(n1);
-
-        // n1 = addToIndex(n1, 1, 1);
-        // printLinkedList(n1);
-
-        // n1 = removeAtHead(n1);
-        // printLinkedList(n1);
-
-        // n1 = removeAtTail(n1);
-        // printLinkedList(n1);
-
-        // n1 = removeAtIndex(n1, 0);
-        // printLinkedList(n1);
-
-        // n1 = removeAtIndex(n1, 1);
-        // printLinkedList(n1);
+        
     }
 }
